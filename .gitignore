@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Variable files may contain credentials/OCIDs
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Plans
+*.tfplan
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
